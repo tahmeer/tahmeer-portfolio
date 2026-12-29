@@ -1,7 +1,7 @@
 import { useEffect, useState, type PropsWithChildren } from 'react'
 import { Link } from 'react-router-dom'
 import { Mail, Menu, X } from 'lucide-react'
-import { navItems, portfolio } from '../data/portfolio'
+import { navItems, portfolio, withBase } from '../data/portfolio'
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -28,7 +28,7 @@ export function Navbar() {
         <nav className="desktop-nav" aria-label="Primary navigation">
           {navItems.map((item) =>
             item.href.startsWith('/#') ? (
-              <a key={item.label} href={item.href}>
+              <a key={item.label} href={withBase(item.href)}>
                 {item.label}
               </a>
             ) : (
@@ -54,7 +54,7 @@ export function Navbar() {
       {open && (
         <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
           {navItems.map((item) => (
-            <a key={item.label} href={item.href} onClick={() => setOpen(false)}>
+            <a key={item.label} href={withBase(item.href)} onClick={() => setOpen(false)}>
               {item.label}
             </a>
           ))}

@@ -21,6 +21,9 @@ export type Project = {
   note?: string
 }
 
+/** Prefixes an absolute site path with the deploy base path. */
+export const withBase = (path: string) => import.meta.env.BASE_URL + path.replace(/^\//, '')
+
 export const portfolio = {
   name: 'Syed Tahmeer Hussain Naqvi',
   shortName: 'Tahmeer Naqvi',

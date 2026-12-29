@@ -32,6 +32,7 @@ import {
   projects,
   skills,
   stats,
+  withBase,
 } from '../data/portfolio'
 import { Reveal } from './Reveal'
 
@@ -84,7 +85,7 @@ export function Hero() {
             <a className="button button--primary" href="#experience">
               View Experience <ArrowRight size={17} />
             </a>
-            <a className="button button--secondary" href={portfolio.cvPath} download>
+            <a className="button button--secondary" href={withBase(portfolio.cvPath)} download>
               <Download size={17} /> Download CV
             </a>
             <a className="button button--ghost" href="#contact">
@@ -105,7 +106,7 @@ export function Hero() {
           </div>
           <div className="portrait-frame">
             <img
-              src="/tahmeer-profile.png"
+              src={withBase('/tahmeer-profile.png')}
               alt="Syed Tahmeer Hussain Naqvi, Senior Software Engineer"
               width="400"
               height="400"
