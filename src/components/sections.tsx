@@ -106,10 +106,10 @@ export function Hero() {
           </div>
           <div className="portrait-frame">
             <img
-              src={withBase('/tahmeer-profile.png')}
+              src={withBase('/tahmeer-profile.jpg')}
               alt="Syed Tahmeer Hussain Naqvi, Senior Software Engineer"
-              width="400"
-              height="400"
+              width="800"
+              height="800"
             />
             <div className="portrait-caption">
               <div className="core-icon"><ServerCog size={24} /></div>
