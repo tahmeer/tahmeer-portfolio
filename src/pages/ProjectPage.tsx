@@ -64,7 +64,7 @@ export function ProjectPage() {
             <div><span>Engagement</span><strong>{project.note ?? 'Public platform'}</strong></div>
             {project.link && (
               <a className="button button--primary button--full" href={project.link} target="_blank" rel="noreferrer">
-                Visit platform <ExternalLink size={16} />
+                {project.linkLabel ?? 'Visit platform'} <ExternalLink size={16} />
               </a>
             )}
           </Reveal>

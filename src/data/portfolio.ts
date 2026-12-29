@@ -17,6 +17,7 @@ export type Project = {
   tech: string[]
   highlights?: string[]
   link?: string
+  linkLabel?: string
   note?: string
 }
 
@@ -270,13 +271,16 @@ export const projects: Project[] = [
       'Built a multi-agent customer support system and a RAG pipeline with guardrails against prompt injection and hallucination.',
     description:
       'A set of generative AI builds: a multi-agent customer support system, a retrieval-augmented generation pipeline built from scratch and then rebuilt on LlamaIndex and LangChain, and a comparison of hosted and local LLMs.',
-    tech: ['Python', 'LangChain', 'LangGraph', 'LlamaIndex', 'ChromaDB', 'Claude API', 'Gemini API', 'Ollama'],
+    tech: ['Python', 'LangChain', 'LangGraph', 'LlamaIndex', 'ChromaDB', 'Claude API', 'Gemini API', 'Ollama', 'Streamlit'],
     highlights: [
+      'Live demo: a chat agent on the Gemini API that answers questions about a rental platform and finds properties by city and budget, choosing its own tools (RAG search, live property search, calculator) and showing each tool call.',
       'Multi-agent customer support system (LangChain, LangGraph): 1 supervisor agent routes requests to 2 specialist agents (Ticket, Email), with automated ticket creation and Gmail SMTP notifications.',
       'RAG pipeline built from scratch (custom embeddings, ChromaDB), then rebuilt with LlamaIndex for retrieval and LangChain for orchestration.',
       '2 guardrails: prompt-injection detection on input and an LLM-as-a-judge grounding check on output to reduce hallucinations.',
       'Compared 2 hosted LLM APIs (Claude, Gemini) with local open-source models on Ollama for cost and performance.',
     ],
+    link: 'https://darent-llm-agent.streamlit.app/',
+    linkLabel: 'Open live demo',
     note: 'Personal R&D Project',
   },
   {
