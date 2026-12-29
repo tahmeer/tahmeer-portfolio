@@ -36,7 +36,7 @@ export const portfolio = {
   hero:
     'Architecting scalable cloud-native microservices and backend systems for enterprise and consumer platforms across Saudi Arabia.',
   summary:
-    'Strategic and results-oriented Senior Software Engineer with over 5 years of progressive experience architecting and delivering enterprise-grade cloud applications and microservices. I bring a proven track record in the Saudi Arabian market — designing scalable systems with NestJS, Node.js, and PHP/Laravel, while optimizing high-traffic infrastructure on Google Cloud Platform. My focus is on bridging technical execution with real market requirements, leading engineering teams, and systematically eliminating technical debt.',
+    'Strategic and results-oriented Senior Software Engineer with over 6 years of progressive experience architecting and delivering enterprise-grade cloud applications and microservices. I bring a proven track record in the Saudi Arabian market — designing scalable systems with NestJS, Node.js, and PHP/Laravel, while optimizing high-traffic infrastructure on Google Cloud Platform. My focus is on bridging technical execution with real market requirements, leading engineering teams, and systematically eliminating technical debt.',
 }
 
 export const navItems = [
@@ -76,7 +76,7 @@ export const impacts = [
 ]
 
 export const stats = [
-  '5+ Years Experience',
+  '6+ Years Experience',
   'Enterprise & Fortune 500 Clients',
   'GCP Cloud Architecture',
   'KSA Market Specialist',
@@ -160,15 +160,16 @@ export const skills = [
 
 export const experiences: Experience[] = [
   {
-    role: 'Senior Software Engineer / On-Site Consultant (Darent)',
-    company: 'MEEZOTECH',
+    role: 'Senior Software Engineer',
+    company: 'DARENT',
     location: 'Riyadh, KSA',
     dates: 'Jan 2026 – Present',
     achievements: [
-      'Deputed on-site to lead the backend product engineering team for the Darent.com real estate rental platform.',
+      'Lead a backend engineering team of 8 on-site in Riyadh for Darent.com, a Saudi real estate rental platform.',
       'Architect and build scalable microservices using NestJS and Node.js, applying Domain-Driven Design.',
       'Optimized the search API, cutting response time from 2–3 minutes to under 2 seconds.',
-      "Streamline engineering standards between Meezotech's architecture team and Darent's product stakeholders.",
+      'Integrated 3 OTA platform APIs (OYO, Almosafer, Kayak) to sync listings, availability and bookings across channels.',
+      'Designed and deployed an internal AI agent for task automation on the OpenAI and Claude APIs with a RAG pipeline.',
     ],
   },
   {
@@ -231,7 +232,7 @@ export const projects: Project[] = [
     name: 'Darent.com',
     category: 'Real Estate & Rental Platform',
     domain: 'PropTech / Rentals',
-    role: 'Senior Engineer / On-Site Consultant',
+    role: 'Senior Software Engineer',
     contribution:
       'Built scalable microservices architecture using NestJS and DDD to support growing Saudi market traffic.',
     description:

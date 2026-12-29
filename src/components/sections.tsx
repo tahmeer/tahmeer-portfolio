@@ -121,7 +121,7 @@ export function Hero() {
             </div>
           </div>
           <div className="architecture-metrics">
-            <div><strong>5+</strong><span>Years</span></div>
+            <div><strong>6+</strong><span>Years</span></div>
             <div><strong>KSA</strong><span>Market</span></div>
             <div><strong>DDD</strong><span>Driven</span></div>
           </div>
@@ -174,7 +174,7 @@ export function Summary() {
         <Reveal className="stats-row">
           {stats.map((stat, index) => (
             <div key={stat}>
-              <strong>{index === 0 ? '5+' : index === 1 ? '500' : index === 2 ? 'GCP' : 'KSA'}</strong>
+              <strong>{index === 0 ? '6+' : index === 1 ? '500' : index === 2 ? 'GCP' : 'KSA'}</strong>
               <span>{stat.replace(/^5\+\s|^Enterprise & Fortune 500\s|^GCP\s|^KSA\s/, '')}</span>
             </div>
           ))}
