@@ -51,7 +51,7 @@ export function ProjectPage() {
                     </a>
                   ))}
                 </div>
-                <p className="case-gallery-note">Screenshots use sample data. Source code and client data are private.</p>
+                <p className="case-gallery-note">Screenshots use sample data. The source code is private.</p>
               </>
             )}
             <h3>The mandate</h3>

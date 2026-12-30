@@ -293,9 +293,9 @@ export const projects: Project[] = [
     name: 'Retail Inventory & POS',
     category: 'Inventory & Point of Sale',
     domain: 'Retail',
-    role: 'Full-Stack Developer',
+    role: 'Creator & Full-Stack Developer',
     contribution:
-      'Designed and built a complete inventory and point-of-sale system for a general store, from the database design to the sales screen.',
+      'Designed and built a complete inventory and point-of-sale system for general stores as my own product, from the database design to the sales screen.',
     description:
       'A web-based inventory and point-of-sale system for a retail store: stock and pricing, a fast sales screen with receipts, restock tracking, and profit analytics in one place.',
     tech: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS', 'Alpine.js', 'Chart.js', 'Vite'],
@@ -313,7 +313,7 @@ export const projects: Project[] = [
       { src: '/projects/retail-pos-analytics.jpg', alt: 'Profit and analytics page with top items and daily trend' },
       { src: '/projects/retail-pos-inventory.jpg', alt: 'Inventory list with prices, stock, margin and status' },
     ],
-    note: 'Private Project',
+    note: 'Personal Project',
   },
   {
     slug: 'ey-billing',
