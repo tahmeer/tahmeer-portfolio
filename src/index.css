@@ -370,7 +370,12 @@ p { margin: 0; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
 
-.case-highlights { margin: 12px 0 0; padding-left: 20px; color: #344a63; line-height: 1.8; }
+.case-highlights { list-style: disc; margin: 12px 0 0; padding-left: 20px; color: #344a63; line-height: 1.8; }
 .case-highlights li { margin-bottom: 8px; }
 @media (min-width: 901px) { .skills-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 901px) { .projects-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+.case-gallery { margin-top: 14px; display: grid; gap: 14px; }
+.case-gallery a { display: block; overflow: hidden; border: 1px solid #dde4ee; border-radius: 12px; box-shadow: 0 8px 24px rgba(11,31,58,.08); }
+.case-gallery img { display: block; width: 100%; height: auto; }
+.case-gallery-note { margin-top: 10px; color: #6b7c93; font-size: 13px; }

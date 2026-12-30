@@ -16,6 +16,7 @@ export type Project = {
   description: string
   tech: string[]
   highlights?: string[]
+  images?: { src: string; alt: string }[]
   link?: string
   linkLabel?: string
   note?: string
@@ -286,6 +287,33 @@ export const projects: Project[] = [
     link: 'https://darent-llm-agent.streamlit.app/',
     linkLabel: 'Open live demo',
     note: 'Personal R&D Project',
+  },
+  {
+    slug: 'retail-pos',
+    name: 'Retail Inventory & POS',
+    category: 'Inventory & Point of Sale',
+    domain: 'Retail',
+    role: 'Full-Stack Developer',
+    contribution:
+      'Designed and built a complete inventory and point-of-sale system for a general store, from the database design to the sales screen.',
+    description:
+      'A web-based inventory and point-of-sale system for a retail store: stock and pricing, a fast sales screen with receipts, restock tracking, and profit analytics in one place.',
+    tech: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS', 'Alpine.js', 'Chart.js', 'Vite'],
+    highlights: [
+      'Inventory with purchase and selling prices, units (kg, gram, litre, piece), profit margin per item and low-stock alerts.',
+      'Sales screen with multiple items per sale, a stock check on every line and numbered receipts.',
+      'Each sale is saved in a single database transaction with row locking, so stock and totals stay correct.',
+      'Restocking with a full log of quantities and costs.',
+      'Dashboard with today\'s sales and profit, a 7-day trend and items running low.',
+      'Analytics by date range: revenue, cost, profit, margin, top 5 items by profit and a daily trend.',
+      'Item search that supports Urdu names.',
+    ],
+    images: [
+      { src: '/projects/retail-pos-dashboard.jpg', alt: 'Dashboard with today\'s sales, profit, 7-day trend and low-stock list' },
+      { src: '/projects/retail-pos-analytics.jpg', alt: 'Profit and analytics page with top items and daily trend' },
+      { src: '/projects/retail-pos-inventory.jpg', alt: 'Inventory list with prices, stock, margin and status' },
+    ],
+    note: 'Private Project',
   },
   {
     slug: 'ey-billing',

@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight, ExternalLink } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { Reveal } from '../components/Reveal'
-import { projects } from '../data/portfolio'
+import { projects, withBase } from '../data/portfolio'
 
 export function ProjectPage() {
   const { slug } = useParams()
@@ -39,6 +39,19 @@ export function ProjectPage() {
                 <ul className="case-highlights">
                   {project.highlights.map((item) => <li key={item}>{item}</li>)}
                 </ul>
+              </>
+            )}
+            {project.images && (
+              <>
+                <h3>Screens</h3>
+                <div className="case-gallery">
+                  {project.images.map((image) => (
+                    <a key={image.src} href={withBase(image.src)} target="_blank" rel="noreferrer">
+                      <img src={withBase(image.src)} alt={image.alt} loading="lazy" />
+                    </a>
+                  ))}
+                </div>
+                <p className="case-gallery-note">Screenshots use sample data. Source code and client data are private.</p>
               </>
             )}
             <h3>The mandate</h3>
