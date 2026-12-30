@@ -316,6 +316,34 @@ export const projects: Project[] = [
     note: 'Personal Project',
   },
   {
+    slug: 'catering-management',
+    name: 'Catering Management System',
+    category: 'Events & Catering Operations',
+    domain: 'Catering / Events',
+    role: 'Creator & Full-Stack Developer',
+    contribution:
+      'Designed and built a complete management system for a catering business as my own product: bookings, quotations, invoices, payments and reports.',
+    description:
+      'A web-based system that runs a catering business end to end: customers and event bookings, a menu with rates, quotations that convert to invoices, payment tracking, an event calendar and reports.',
+    tech: ['Laravel', 'PHP', 'MySQL', 'Blade', 'JavaScript', 'FullCalendar'],
+    highlights: [
+      'Event bookings by type (wedding, mehndi, barat, walima, corporate and more) with a status flow from inquiry to quoted, confirmed and completed.',
+      'Quotations built from the menu and its rates, with discount and tax, a printable layout and one-click conversion to an invoice.',
+      'Invoices with payments by cash, bank transfer, JazzCash, Easypaisa or cheque, and automatic unpaid, partial and paid status.',
+      'Calendar with month, week and list views of all events.',
+      'Dashboard with today\'s jobs, upcoming events, monthly sales and outstanding invoices.',
+      'Reports by date range: billed, collected and outstanding amounts, events by type and payments received.',
+      'Settings for company details, document numbering, tax, terms and bank details, behind a secure login.',
+    ],
+    images: [
+      { src: '/projects/catering-dashboard.jpg', alt: 'Dashboard with upcoming events, monthly sales and outstanding invoices' },
+      { src: '/projects/catering-quotation.jpg', alt: 'Quotation with menu items, discount and total' },
+      { src: '/projects/catering-calendar.jpg', alt: 'Monthly calendar of catering events' },
+      { src: '/projects/catering-reports.jpg', alt: 'Reports with billed, collected and outstanding amounts' },
+    ],
+    note: 'Personal Project',
+  },
+  {
     slug: 'ey-billing',
     name: 'EY Corporate Billing System',
     category: 'Enterprise Finance',
